@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "npm run partytown && next build",
+    "dev": "node init && next dev",
+    "build": "node init && npm run partytown && next build",
     "partytown": "partytown copylib public/~partytown",
-    "start": "next start",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
